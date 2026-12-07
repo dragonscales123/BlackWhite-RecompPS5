@@ -1,7 +1,7 @@
 # Black & White — PS5 Recomp
 
 A port of **Lionhead's Black & White (2001)** to a jailbroken **PlayStation 5**
-as a homebrew title (`PPSA99216`), built on
+as a homebrew title (`PPSA99218`), built on
 [Recomp Toolkit](https://github.com/wraitii/recomp-toolkit) static
 recompilation.
 
@@ -55,7 +55,7 @@ line quickly and no stroke has started in the last second (found in the
 [bw1-decomp](https://github.com/openblack/bw1-decomp) reconstruction of
 `HandStateCreature`), so the controller performs a dedicated swipe.
 
-Controls can be tuned without rebuilding through `/data/homebrew/PPSA99216/ps5-env.txt`:
+Controls can be tuned without rebuilding through `/data/homebrew/PPSA99218/ps5-env.txt`:
 `RECOMP_PAD_STICKS=hand-right` (swap the sticks), `RECOMP_PAD_CURSOR_SPEED`,
 `RECOMP_PAD_SLAP`, `RECOMP_PAD_FLICK=0`.
 
@@ -83,8 +83,8 @@ will live under `ps5/` in this repository.
 
 Requires a Linux/WSL host with the PS5 payload SDK and PS5 Vulkan toolchain
 (prospero-clang), Rust nightly, CMake and Ninja, plus your own Black & White
-1.42 files. The build produces `eboot.bin` for the `PPSA99216` title folder;
-copy it with the game data to `/data/homebrew/PPSA99216/` on the console.
+1.42 files. The build produces `eboot.bin` for the `PPSA99218` title folder;
+copy it with the game data to `/data/homebrew/PPSA99218/` on the console.
 
 Detailed build steps will be added with the `ps5/` sources.
 
